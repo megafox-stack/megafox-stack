@@ -106,6 +106,7 @@ Features:
 Add and track expenses
 Categorization support
 Simple and efficient interface
+-----
 🔢 Numerical Calculations Tool
 
 Performs various mathematical and numerical computations.
@@ -115,7 +116,7 @@ Features:
 Handles multiple calculations
 Useful for quick problem solving
 Lightweight utility tool
-
+------
 ### 🧩 GitHub Organizer *(In Progress)*
 
 A tool designed to organize and manage GitHub repositories efficiently.
