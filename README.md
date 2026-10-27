@@ -1,170 +1,122 @@
-# 👋 Hi, I'm Archit
+# Archit Naik
 
-🚀 Engineering Student | Python Developer
-💡 I build real-world tools focused on automation, file management, and code organization
+### AI-Assisted Builder | Aspiring Software Engineer
 
----
+I build software applications, automation tools, and practical solutions using programming, AI-assisted development, and iterative problem-solving.
 
-## 🧠 About Me
+I'm an engineering student exploring the intersection of software engineering and artificial intelligence. I use AI tools to accelerate development, explore technical approaches, debug problems, and turn ideas into working applications while continuously strengthening my understanding of the underlying systems.
 
-* 🔧 Passionate about building useful software tools
-* 📂 Focused on automation & productivity systems
-* 🌐 Exploring backend and GUI-based applications
-* 📈 Continuously improving my development skills
+My goal is to build useful, maintainable software and grow from prototypes to complete, reliable applications.
 
----
+## About Me
 
-## 🛠 Tech Stack
+- Interested in AI-assisted software development and intelligent automation.
+- Building applications and developer utilities using Python.
+- Exploring backend development, APIs, databases, and full-stack architecture.
+- Interested in system design, software integration, and application deployment.
+- Continuously learning through hands-on projects and experimentation.
 
-* **Languages:** Python
+## Technical Interests
 
-* **Frameworks & Libraries:**
+| Area | Focus |
+|---|---|
+| AI-Assisted Development | AI coding tools, code generation, debugging, and development workflows |
+| Software Engineering | Application logic, modular design, testing, and maintainability |
+| Automation | Scripting, file management, and productivity tools |
+| Backend Development | APIs, databases, server-side logic, and application integration |
+| Intelligent Applications | Exploring practical applications of AI and data processing |
 
-  * Flask (Web Development)
-  * Tkinter (GUI Applications)
+## Tech Stack
 
-* **Core Skills:**
+**Languages**
 
-  * Automation & Scripting
-  * File & Code Organization
-  * Data Processing
-  * Backend Development (Basics)
+Python, HTML, CSS
 
-* **Tools & Platforms:**
+**Frameworks and Libraries**
 
-  * Git & GitHub
+Flask, Tkinter
 
----
+**Tools and Platforms**
 
-## 🚀 Projects
+Git, GitHub, Visual Studio Code
 
-### 📊 Code Analyzer
+**Development Approach**
 
-A tool that analyzes code structure and helps improve readability and organization.
+AI-assisted coding, iterative development, debugging, and continuous improvement.
 
-**Features:**
+## Projects
 
-* Detects patterns in code
-* Highlights structural improvements
-* Beginner-friendly usage
+### Code Analyzer
 
----
+A developer utility focused on examining source code and supporting better code organization.
 
-### 🔍 File Finder
+**Technologies:** Python
 
-Efficiently searches and locates files within large directories.
+### File Finder
 
-**Features:**
+A utility designed to simplify file discovery across directory structures.
 
-* Fast file searching
-* Filter-based results
-* Lightweight and simple CLI
+**Technologies:** Python, file-system operations
 
----
+### Intelligent File Organizer
 
-### 📂 Intelligent File Organizer
+An automation tool that organizes files into structured directories based on file types and organizational rules.
 
-Automatically organizes files into structured folders based on type and rules.
+**Technologies:** Python, OS and file-management libraries
 
-**Features:**
+### Bank Management System
 
-* Sorts files by type
-* Reduces clutter
-* Customizable organization logic
+A project exploring banking workflows, account operations, and application logic.
 
----
+**Technologies:** Python
 
-### 🎮 RPG Game
+### Expense Tracker
 
-A text-based role-playing game built in Python.
+A project focused on recording expenses and organizing financial information.
 
-**Features:**
+**Technologies:** Python
 
-* Player progression system
-* Combat mechanics
-* Inventory management
+### RPG Game
 
----
+A game project exploring interactive logic, player progression, and game mechanics.
 
-### 🏦 Bank Management System
+**Technologies:** Python
 
-Simulates basic banking operations and transactions.
+Explore the repositories for source code, implementation details, and project-specific documentation.
 
-**Features:**
+## My Development Workflow
 
-* Account creation
-* Deposit & withdrawal system
-* Transaction handling
+1. **Research:** Understand the problem, requirements, and possible solutions.
+2. **Design:** Break the application into components and plan the implementation.
+3. **Build:** Use programming and AI-assisted development to implement features.
+4. **Debug:** Investigate errors, validate assumptions, and refine the code.
+5. **Test:** Verify that the application behaves as intended.
+6. **Improve:** Refactor, integrate components, and address limitations.
 
----
-Expense Tracker
+I view AI as an engineering tool that can improve development speed and support learning. Understanding the generated code, validating its behavior, and making sound technical decisions remain essential parts of the process.
 
-Tracks and manages daily expenses for better financial control.
+## Current Focus
 
-Features:
+- Building complete applications from initial idea to implementation.
+- Improving Python and software development fundamentals.
+- Exploring AI integration and intelligent automation.
+- Learning backend architecture, APIs, and database management.
+- Developing better testing, debugging, and deployment practices.
 
-Add and track expenses
-Categorization support
-Simple and efficient interface
------
-🔢 Numerical Calculations Tool
+## GitHub Statistics
 
-Performs various mathematical and numerical computations.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=megafox-stack&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+</p>
 
-Features:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=megafox-stack&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+</p>
 
-Handles multiple calculations
-Useful for quick problem solving
-Lightweight utility tool
-------
-### 🧩 GitHub Organizer *(In Progress)*
+## Connect
 
-A tool designed to organize and manage GitHub repositories efficiently.
-
-**Planned Features:**
-
-* Repository categorization
-* Code organization tools
-* Automation features
+GitHub: [megafox-stack](https://github.com/megafox-stack)
 
 ---
 
-## 📈 Currently Working On
-
-* Enhancing existing projects with better UI/UX
-* Building web apps using Flask
-* Creating GUI-based tools using Tkinter
-
----
-
-## 🎯 Goals
-
-* Build impactful real-world applications
-* Develop advanced Python and backend skills
-* Explore AI-powered automation tools
-
----
-
-## 📫 Connect With Me
-
-* GitHub: https://github.com/megafox-stack
-
----
-
-⭐ *Check out my repositories to see my work in action!*
-
-
-<!--
-**megafox-stack/megafox-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Building with AI. Learning through engineering. Improving through iteration.*
