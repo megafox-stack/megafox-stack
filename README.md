@@ -1,6 +1,6 @@
 # Archit Naik
 
-### AI-Assisted Builder | Aspiring Software Engineer
+### AI-Assisted Builder 
 
 I build software applications, automation tools, and practical solutions using programming, AI-assisted development, and iterative problem-solving.
 
