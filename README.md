@@ -76,11 +76,13 @@ A project focused on recording expenses and organizing financial information.
 
 **Technologies:** Python
 
-Attendance Tracker
+**Attendance Tracker**
 
 An Android application designed to help students monitor and manage their academic attendance efficiently.
 
 The application simplifies attendance tracking by combining timetable-based attendance management, manual attendance updates, and automatic attendance calculations in one place.
+
+**technologies**:sqlite,kotlin
 
 Explore the repositories for source code, implementation details, and project-specific documentation.
 
