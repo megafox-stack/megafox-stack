@@ -121,4 +121,4 @@ GitHub: [megafox-stack](https://github.com/megafox-stack)
 
 ---
 
-*Building with AI. Learning through engineering. Improving through iteration.*
+
