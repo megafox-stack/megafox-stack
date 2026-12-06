@@ -76,11 +76,11 @@ A project focused on recording expenses and organizing financial information.
 
 **Technologies:** Python
 
-### RPG Game
+Attendance Tracker
 
-A game project exploring interactive logic, player progression, and game mechanics.
+An Android application designed to help students monitor and manage their academic attendance efficiently.
 
-**Technologies:** Python
+The application simplifies attendance tracking by combining timetable-based attendance management, manual attendance updates, and automatic attendance calculations in one place.
 
 Explore the repositories for source code, implementation details, and project-specific documentation.
 
