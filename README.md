@@ -6,7 +6,7 @@ I build software applications, automation tools, and practical solutions using p
 
 I'm an engineering student exploring the intersection of software engineering and artificial intelligence. I use AI tools to accelerate development, explore technical approaches, debug problems, and turn ideas into working applications while continuously strengthening my understanding of the underlying systems.
 
-My goal is to build useful, maintainable software and grow from prototypes to complete, reliable applications.
+My goal is to build useful, maintainable software and hardware and grow from prototypes to complete, reliable applications.
 
 ## About Me
 
